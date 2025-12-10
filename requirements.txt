@@ -1,0 +1,23 @@
+# Core OCR and Image Processing
+easyocr
+opencv-python
+Pillow
+numpy
+
+# PII Detection
+presidio-analyzer
+presidio-anonymizer
+spacy
+
+# Text Processing
+python-Levenshtein
+fuzzywuzzy
+
+# Data Handling & Visualization
+pandas
+matplotlib
+jupyter
+ipywidgets
+
+# Utilities
+tqdm
